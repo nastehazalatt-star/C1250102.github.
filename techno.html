@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Online News Portal</title>
+    <style>
+            *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+
+    background:#f4f7fb;
+    color:#222;
+    padding-bottom:40px;
+
+}
+
+
+
+/* Header */
+
+header{
+
+    background:#002b45;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+
+}
+
+
+.logo h1{
+
+    color:#ffd700;
+    font-size:32px;
+
+}
+
+
+
+nav ul{
+
+    display:flex;
+    list-style:none;
+    gap:25px;
+
+}
+
+
+nav ul li a{
+
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition: color 0.2s ease, background 0.2s ease;
+
+}
+
+
+nav ul li a:hover{
+
+    color:#ffd700;
+
+}
+
+
+
+/* Hero */
+
+.hero{
+
+    height:400px;
+    background:
+    linear-gradient(
+    rgba(0,43,69,0.8),
+    rgba(0,100,50,0.7)
+    ),
+    url("../images/news1.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    padding-left:8%;
+
+}
+
+
+
+.hero-content{
+
+    color:white;
+    max-width:600px;
+
+}
+
+
+.hero-content h2{
+
+    font-size:45px;
+    margin-bottom:20px;
+
+}
+
+
+.hero-content p{
+
+    font-size:18px;
+    line-height:1.6;
+
+}
+
+
+button{
+
+    background:#ffd700;
+    border:none;
+    padding:12px 25px;
+    margin-top:20px;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius:5px;
+
+}
+
+
+button:hover{
+
+    background:#006400;
+    color:white;
+
+}
+
+/* Hero */
+
+.hero{
+
+    height:400px;
+    background:
+    linear-gradient(
+    rgba(0,43,69,0.8),
+    rgba(0,100,50,0.7)
+    ),
+    url("../images/news1.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    padding-left:8%;
+
+}
+
+
+
+.hero-content{
+
+    color:white;
+    max-width:600px;
+
+}
+
+
+.hero-content h2{
+
+    font-size:45px;
+    margin-bottom:20px;
+
+}
+
+
+.hero-content p{
+
+    font-size:18px;
+    line-height:1.6;
+
+}
+
+
+button{
+
+    background:#ffd700;
+    border:none;
+    padding:12px 25px;
+    margin-top:20px;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius:5px;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+
+}
+
+
+button:hover{
+
+    background:#006400;
+    color:white;
+    transform: translateY(-1px);
+
+}
+
+
+.content-section {
+    width:85%;
+    margin:40px auto 0;
+    padding:40px 0 60px;
+}
+
+.content-section main {
+    display:block;
+}
+
+.content-section .section-title {
+    margin-bottom:30px;
+}
+
+
+/* Main Area */
+
+.container{
+
+    width:85%;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:3fr 1fr;
+    gap:30px;
+
+}
+
+
+.section-title{
+
+    color:#002b45;
+    margin-bottom:25px;
+
+}
+
+
+
+.articles{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+}
+
+
+.card{
+
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+}
+
+.card:hover{
+    transform: translateY(-4px);
+    box-shadow:0 12px 28px rgba(0,0,0,0.14);
+}
+
+
+.card img{
+
+    width:100%;
+    height:180px;
+    object-fit:cover;
+
+}
+
+
+
+.card h3{
+
+    color:#006400;
+    padding:15px;
+
+}
+
+
+
+.card p{
+
+    padding:0 15px;
+    line-height:1.5;
+
+}
+
+
+
+.card a{
+
+    display:block;
+    padding:15px;
+    color:#002b45;
+    font-weight:bold;
+    text-decoration:none;
+    transition: color 0.2s ease, background 0.2s ease;
+
+}
+
+.card a:hover {
+    color: #004d24;
+    background: rgba(0, 100, 0, 0.06);
+}
+/* footer */
+footer{
+
+    background:#002b45;
+    color:white;
+    text-align:center;
+    padding:20px;
+
+}
+
+
+    </style>
+</head>
+<body>
+<header>
+
+    <div class="logo">
+        <h1>NewsWorld</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="politics.html">Politics</a></li>
+            <li><a href="sports.html">Sports</a></li>
+            <li><a href="techno.html">Technology</a></li>
+            <li><a href="help.html">Help</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+        <h2>Latest News in Technology</h2>
+
+        <h1>The latest AI news we announced in May 2026</h1>
+
+        <p>
+           Jun 05, 2026
+     Here’s a recap of our biggest AI updates from May, including announcements from Google I/O 2026,
+     the Android Show and Google Health. 
+        </p>
+
+        <button>Read More</button>
+    </div>
+
+</section>
+<section class="content-section">
+
+<main>
+
+<h2 class="section-title">Featured Articles</h2>
+
+
+<div class="articles">
+
+
+<div class="card">
+
+<img src="ai.jpeg">
+
+<h3>Generative AI Assistant</h3>
+
+<p>
+Generative AI Assistants are software programs that use Artificial Intelligence (AI) to interact
+ with people, create content,
+ analyze information, and help complete different tasks.
+</p>
+
+<a href="#">Read More</a>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="coding.jpeg">
+
+<h3>Coding Assistant</h3>
+
+<p>
+Coding Assistants are AI-powered tools that help programmers write, understand,
+ and improve computer code. They use artificial intelligence to provide suggestions,
+ find errors, and make software development faster and easier.
+</p>
+
+<a href="#">Read More</a>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="robot.jpeg">
+
+<h3>Robotics and AI partnerships</h3>
+<p>
+Robotics and AI partnerships are collaborations between technology companies, 
+research organizations, 
+and robotics manufacturers to combine Artificial Intelligence (AI) with robots
+</p>
+<a href="#">Read More</a>
+
+</div>
+
+
+</div>
+
+</main>
+</section>
+<footer>
+<p>
+© 2026 nasteha salad | Online News Portal
+</p>
+</footer>
+</body>
+</html>
